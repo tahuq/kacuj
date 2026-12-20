@@ -25,7 +25,7 @@ Zero dependencies; requires Python 3.10 or newer.
 ## Quick start
 
 ```sh
-python -m kacuj sample.path
+python3 src/main.py sample.path
 ```
 
 From code:
